@@ -1,8 +1,8 @@
 import React, {useCallback, useEffect} from "react";
 import {useDispatch} from "react-redux";
 import {useLocation, useMatch, useNavigate} from "react-router-dom";
-import {CONTACT_PATH} from "../config.js";
-import {actions} from "../store/contactSlice.js";
+import {CONTACT_PATH} from "./config.js";
+import {actions} from "./contactSlice.js";
 import ContactDialog from "./ContactDialog.jsx";
 
 export default function ContactApp() {

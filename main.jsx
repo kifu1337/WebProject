@@ -2,9 +2,9 @@ import React from "react";
 import {createRoot} from "react-dom/client";
 import {Provider} from "react-redux";
 import {BrowserRouter} from "react-router-dom";
-import ContactApp from "./components/ContactApp.jsx";
+import ContactApp from "./ContactApp.jsx";
 import {CONTACT_PATH} from "./config.js";
-import {store} from "./store/index.js";
+import {store} from "./index.js";
 
 // Сайт может лежать не в корне (например, /repo/), поэтому базовый путь вычисляем из адреса
 function getBasename() {

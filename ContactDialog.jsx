@@ -1,8 +1,8 @@
 import React, {useEffect, useRef, useState} from "react";
 import {useDispatch, useSelector} from "react-redux";
-import {ANIMATION_MS, TEXT} from "../config.js";
-import {animate} from "../lib/animate.js";
-import {actions, submitContact} from "../store/contactSlice.js";
+import {ANIMATION_MS, TEXT} from "./config.js";
+import {animate} from "./animate.js";
+import {actions, submitContact} from "./contactSlice.js";
 
 const FOCUSABLE = "input:not([disabled]), textarea:not([disabled]), button:not([disabled]), a[href]";
 

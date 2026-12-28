@@ -27954,8 +27954,9 @@ Take a look at the reducer(s) handling this action type: ${action.type}.
         state.errors = action.payload;
       },
       setField(state, action) {
-        state.values[action.payload.name] = action.payload.value;
-        delete state.errors[action.payload.name];
+        const { name, value } = action.payload;
+        state.values[name] = name === "name" ? value.replace(/\p{Nd}/gu, "") : value;
+        delete state.errors[name];
       }
     }
   });

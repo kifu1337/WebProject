@@ -1,6 +1,6 @@
 /*jslint browser, long */
 import {createSlice} from "@reduxjs/toolkit";
-import {TEXT} from "../config.js";
+import {TEXT} from "./config.js";
 
 const data = window.contactData;
 const initialState = {
